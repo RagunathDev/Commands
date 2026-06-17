@@ -1,4 +1,14 @@
 # Commands
+# Commands
+
+| Purpose | Mac/Linux | Windows CMD | Example |
+|----------|----------|-------------|----------|
+| Current Folder | pwd | cd | pwd |
+| List Files | ls | dir | ls |
+| Change Folder | cd folderName | cd folderName | cd project |
+| Go Back | cd .. | cd .. | cd .. |
+| Clear Terminal | clear | cls | clear |
+
 +----------------------+----------------------+----------------------+----------------------------------+
 | Purpose              | Mac / Linux          | Windows CMD          | Example                          |
 +----------------------+----------------------+----------------------+----------------------------------+
